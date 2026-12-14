@@ -1,0 +1,21 @@
+# 📡 Trading signals: https://194-242-56-10.sslip.io/m/gh
+/node_modules/
+/data/
+/runtime/
+/local-ai/
+/.cache/
+/artifacts/
+/release/
+/dist/
+/dist-electron/
+.env
+.env.*
+*.sqlite*
+*.db
+*.dpapi
+*.session*
+*.partial
+*.log
+telegram-config.json
+telegram-groups.json
+/private/
